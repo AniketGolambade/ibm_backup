@@ -1,0 +1,7 @@
+31-1-2023
+ALTER TABLE `lists` ADD `daily_limit_reached` TINYINT(1) NOT NULL DEFAULT '0' AFTER `deleted`;
+
+1-2-2023
+CREATE TABLE `sitemana`.`setting` (`id` INT NOT NULL AUTO_INCREMENT , `list_daily_cap` VARCHAR(2000) NOT NULL , PRIMARY KEY (`id`)) ENGINE = InnoDB;
+
+CREATE TABLE `sitemana`.`limit_after_leads` (`id` INT NOT NULL AUTO_INCREMENT , `email` VARCHAR(255) NOT NULL , PRIMARY KEY (`id`)) ENGINE = InnoDB;

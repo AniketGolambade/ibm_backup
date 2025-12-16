@@ -1,0 +1,23 @@
+# Logs
+*.log
+ibm_log/
+ibm_log_2/
+ibm_log_3/
+*/ibm_log*/
+
+# Large text files
+sending_list.txt
+sending_list_old.txt
+*.txt
+
+# SQL Dumps
+*.sql
+
+# Temporary files
+*.tmp
+*.bak
+.DS_Store
+Thumbs.db
+
+# Node modules (if any)
+node_modules/

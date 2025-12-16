@@ -1,0 +1,17 @@
+/cli/index.php
+/cli/sunset_policy/index.php
+/cli/sitemana/index.php
+/web/reengage/index.php
+/web/sunset_policy/index.php
+/web/reengage/uploads/
+/web/reengage/newcsv/
+/web/reengage/ongagefile/
+# /cli/inboxmailers_integration/index.php
+/uploads
+/web/inboxmailers_integration/index.php
+ibm_log/
+ibm_log_2/
+ibm_log_3/
+web/inboxmailers_integration/error_log
+sitemana_logs/
+openfi_log/

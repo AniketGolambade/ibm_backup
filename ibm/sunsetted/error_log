@@ -1,0 +1,5 @@
+[30-Aug-2024 13:29:59 UTC] PHP Warning:  mysqli_connect(): (HY000/1045): Access denied for user 'root'@'localhost' (using password: NO) in /home/inboxmailers/public_html/sunsetted/sunsetted_generate_report.php on line 10
+[30-Aug-2024 13:43:56 UTC] PHP Warning:  mysqli_connect(): (HY000/1045): Access denied for user 'root'@'localhost' (using password: NO) in /home/inboxmailers/public_html/sunsetted/sunsetted_generate_report.php on line 10
+[30-Aug-2024 13:45:12 UTC] PHP Warning:  mysqli_connect(): (HY000/1045): Access denied for user 'root'@'localhost' (using password: NO) in /home/inboxmailers/public_html/sunsetted/sunsetted_generate_report.php on line 10
+[30-Aug-2024 13:47:45 UTC] PHP Warning:  mysqli_connect(): (HY000/1045): Access denied for user 'root'@'localhost' (using password: NO) in /home/inboxmailers/public_html/sunsetted/sunsetted_generate_report.php on line 10
+[30-Aug-2024 13:53:12 UTC] PHP Warning:  mysqli_connect(): (HY000/1044): Access denied for user 'inboxmailers_integration'@'localhost' to database 'inboxmailers_sunsetted_contacts' in /home/inboxmailers/public_html/sunsetted/sunsetted_generate_report.php on line 10

@@ -1,0 +1,578 @@
+[15-Dec-2023 00:06:24 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[HY000] [1040] Too many connections in /home/inboxmailers/public_html/mark_lop_cross_pollination/lib/mySql.class.php:20
+Stack trace:
+#0 /home/inboxmailers/public_html/mark_lop_cross_pollination/lib/mySql.class.php(20): PDO->__construct('mysql:host=loca...', 'inboxmailers_in...', 'Fltuq(vbLY+n', Array)
+#1 /home/inboxmailers/public_html/mark_lop_cross_pollination/lib/siCommon.class.php(13): mySql->__construct('localhost', 'inboxmailers_in...', 'Fltuq(vbLY+n', 'inboxmailers_in...')
+#2 /home/inboxmailers/public_html/mark_lop_cross_pollination/lib/lists.class.php(13): siCommon->__construct('localhost', 'inboxmailers_in...', 'Fltuq(vbLY+n', 'inboxmailers_in...')
+#3 /home/inboxmailers/public_html/mark_lop_cross_pollination/controllers/inboxmailers_integration/modules/home/controller.php(105): lists->__construct(Array)
+#4 /home/inboxmailers/public_html/mark_lop_cross_pollination/cli/inboxmailers_integration/index.php(38) : eval()'d code(1): homeController->callProcessSignal()
+#5 /home/i in /home/inboxmailers/public_html/mark_lop_cross_pollination/lib/mySql.class.php on line 20
+[15-Dec-2023 00:06:24 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[HY000] [1040] Too many connections in /home/inboxmailers/public_html/mark_lop_cross_pollination/lib/mySql.class.php:20
+Stack trace:
+#0 /home/inboxmailers/public_html/mark_lop_cross_pollination/lib/mySql.class.php(20): PDO->__construct('mysql:host=loca...', 'inboxmailers_in...', 'Fltuq(vbLY+n', Array)
+#1 /home/inboxmailers/public_html/mark_lop_cross_pollination/lib/siCommon.class.php(13): mySql->__construct('', '', '', '')
+#2 /home/inboxmailers/public_html/mark_lop_cross_pollination/controllers/inboxmailers_integration/modules/home/controller.php(138): siCommon->__construct()
+#3 /home/inboxmailers/public_html/mark_lop_cross_pollination/cli/inboxmailers_integration/index.php(38) : eval()'d code(1): homeController->callProcessSignal()
+#4 /home/inboxmailers/public_html/mark_lop_cross_pollination/cli/inboxmailers_integration/index.php(38): eval()
+#5 {main}
+  thrown in /home/inboxmailers/public_html/mark_lop_cross_pollination/lib/mySql.class.php on line 20
+[15-Dec-2023 00:06:24 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[HY000] [1040] Too many connections in /home/inboxmailers/public_html/mark_lop_cross_pollination/lib/mySql.class.php:20
+Stack trace:
+#0 /home/inboxmailers/public_html/mark_lop_cross_pollination/lib/mySql.class.php(20): PDO->__construct('mysql:host=loca...', 'inboxmailers_in...', 'Fltuq(vbLY+n', Array)
+#1 /home/inboxmailers/public_html/mark_lop_cross_pollination/lib/siCommon.class.php(13): mySql->__construct('localhost', 'inboxmailers_in...', 'Fltuq(vbLY+n', 'inboxmailers_in...')
+#2 /home/inboxmailers/public_html/mark_lop_cross_pollination/lib/lists.class.php(13): siCommon->__construct('localhost', 'inboxmailers_in...', 'Fltuq(vbLY+n', 'inboxmailers_in...')
+#3 /home/inboxmailers/public_html/mark_lop_cross_pollination/controllers/inboxmailers_integration/modules/home/controller.php(105): lists->__construct(Array)
+#4 /home/inboxmailers/public_html/mark_lop_cross_pollination/cli/inboxmailers_integration/index.php(38) : eval()'d code(1): homeController->callProcessSignal()
+#5 /home/i in /home/inboxmailers/public_html/mark_lop_cross_pollination/lib/mySql.class.php on line 20
+[15-Dec-2023 00:06:25 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[HY000] [1040] Too many connections in /home/inboxmailers/public_html/mark_lop_cross_pollination/lib/mySql.class.php:20
+Stack trace:
+#0 /home/inboxmailers/public_html/mark_lop_cross_pollination/lib/mySql.class.php(20): PDO->__construct('mysql:host=loca...', 'inboxmailers_in...', 'Fltuq(vbLY+n', Array)
+#1 /home/inboxmailers/public_html/mark_lop_cross_pollination/lib/siCommon.class.php(13): mySql->__construct('localhost', 'inboxmailers_in...', 'Fltuq(vbLY+n', 'inboxmailers_in...')
+#2 /home/inboxmailers/public_html/mark_lop_cross_pollination/lib/lists.class.php(13): siCommon->__construct('localhost', 'inboxmailers_in...', 'Fltuq(vbLY+n', 'inboxmailers_in...')
+#3 /home/inboxmailers/public_html/mark_lop_cross_pollination/controllers/inboxmailers_integration/modules/home/controller.php(105): lists->__construct(Array)
+#4 /home/inboxmailers/public_html/mark_lop_cross_pollination/cli/inboxmailers_integration/index.php(38) : eval()'d code(1): homeController->callProcessSignal()
+#5 /home/i in /home/inboxmailers/public_html/mark_lop_cross_pollination/lib/mySql.class.php on line 20
+[15-Dec-2023 00:06:25 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[HY000] [1040] Too many connections in /home/inboxmailers/public_html/mark_lop_cross_pollination/lib/mySql.class.php:20
+Stack trace:
+#0 /home/inboxmailers/public_html/mark_lop_cross_pollination/lib/mySql.class.php(20): PDO->__construct('mysql:host=loca...', 'inboxmailers_in...', 'Fltuq(vbLY+n', Array)
+#1 /home/inboxmailers/public_html/mark_lop_cross_pollination/lib/siCommon.class.php(13): mySql->__construct('', '', '', '')
+#2 /home/inboxmailers/public_html/mark_lop_cross_pollination/controllers/inboxmailers_integration/modules/home/controller.php(138): siCommon->__construct()
+#3 /home/inboxmailers/public_html/mark_lop_cross_pollination/cli/inboxmailers_integration/index.php(38) : eval()'d code(1): homeController->callProcessSignal()
+#4 /home/inboxmailers/public_html/mark_lop_cross_pollination/cli/inboxmailers_integration/index.php(38): eval()
+#5 {main}
+  thrown in /home/inboxmailers/public_html/mark_lop_cross_pollination/lib/mySql.class.php on line 20
+[15-Dec-2023 00:06:26 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[HY000] [1040] Too many connections in /home/inboxmailers/public_html/mark_lop_cross_pollination/lib/mySql.class.php:20
+Stack trace:
+#0 /home/inboxmailers/public_html/mark_lop_cross_pollination/lib/mySql.class.php(20): PDO->__construct('mysql:host=loca...', 'inboxmailers_in...', 'Fltuq(vbLY+n', Array)
+#1 /home/inboxmailers/public_html/mark_lop_cross_pollination/lib/siCommon.class.php(13): mySql->__construct('localhost', 'inboxmailers_in...', 'Fltuq(vbLY+n', 'inboxmailers_in...')
+#2 /home/inboxmailers/public_html/mark_lop_cross_pollination/lib/lists.class.php(13): siCommon->__construct('localhost', 'inboxmailers_in...', 'Fltuq(vbLY+n', 'inboxmailers_in...')
+#3 /home/inboxmailers/public_html/mark_lop_cross_pollination/controllers/inboxmailers_integration/modules/home/controller.php(105): lists->__construct(Array)
+#4 /home/inboxmailers/public_html/mark_lop_cross_pollination/cli/inboxmailers_integration/index.php(38) : eval()'d code(1): homeController->callProcessSignal()
+#5 /home/i in /home/inboxmailers/public_html/mark_lop_cross_pollination/lib/mySql.class.php on line 20
+[15-Dec-2023 00:27:05 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[HY000] [1040] Too many connections in /home/inboxmailers/public_html/mark_lop_cross_pollination/lib/mySql.class.php:20
+Stack trace:
+#0 /home/inboxmailers/public_html/mark_lop_cross_pollination/lib/mySql.class.php(20): PDO->__construct('mysql:host=loca...', 'inboxmailers_in...', 'Fltuq(vbLY+n', Array)
+#1 /home/inboxmailers/public_html/mark_lop_cross_pollination/lib/siCommon.class.php(13): mySql->__construct('', '', '', '')
+#2 /home/inboxmailers/public_html/mark_lop_cross_pollination/controllers/inboxmailers_integration/modules/home/controller.php(138): siCommon->__construct()
+#3 /home/inboxmailers/public_html/mark_lop_cross_pollination/cli/inboxmailers_integration/index.php(38) : eval()'d code(1): homeController->callProcessSignal()
+#4 /home/inboxmailers/public_html/mark_lop_cross_pollination/cli/inboxmailers_integration/index.php(38): eval()
+#5 {main}
+  thrown in /home/inboxmailers/public_html/mark_lop_cross_pollination/lib/mySql.class.php on line 20
+[15-Dec-2023 00:27:06 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[HY000] [1040] Too many connections in /home/inboxmailers/public_html/mark_lop_cross_pollination/lib/campaigns.class.php:19
+Stack trace:
+#0 /home/inboxmailers/public_html/mark_lop_cross_pollination/lib/campaigns.class.php(19): PDO->__construct('mysql:host=loca...', 'inboxmailers_in...', 'Fltuq(vbLY+n', Array)
+#1 /home/inboxmailers/public_html/mark_lop_cross_pollination/controllers/inboxmailers_integration/modules/home/controller.php(83): campaigns->__construct()
+#2 /home/inboxmailers/public_html/mark_lop_cross_pollination/cli/inboxmailers_integration/index.php(38) : eval()'d code(1): homeController->callProcessSignal()
+#3 /home/inboxmailers/public_html/mark_lop_cross_pollination/cli/inboxmailers_integration/index.php(38): eval()
+#4 {main}
+  thrown in /home/inboxmailers/public_html/mark_lop_cross_pollination/lib/campaigns.class.php on line 19
+[15-Dec-2023 00:27:06 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[HY000] [1040] Too many connections in /home/inboxmailers/public_html/mark_lop_cross_pollination/lib/mySql.class.php:20
+Stack trace:
+#0 /home/inboxmailers/public_html/mark_lop_cross_pollination/lib/mySql.class.php(20): PDO->__construct('mysql:host=loca...', 'inboxmailers_in...', 'Fltuq(vbLY+n', Array)
+#1 /home/inboxmailers/public_html/mark_lop_cross_pollination/lib/siCommon.class.php(13): mySql->__construct('', '', '', '')
+#2 /home/inboxmailers/public_html/mark_lop_cross_pollination/controllers/inboxmailers_integration/modules/home/controller.php(138): siCommon->__construct()
+#3 /home/inboxmailers/public_html/mark_lop_cross_pollination/cli/inboxmailers_integration/index.php(38) : eval()'d code(1): homeController->callProcessSignal()
+#4 /home/inboxmailers/public_html/mark_lop_cross_pollination/cli/inboxmailers_integration/index.php(38): eval()
+#5 {main}
+  thrown in /home/inboxmailers/public_html/mark_lop_cross_pollination/lib/mySql.class.php on line 20
+[15-Dec-2023 00:27:07 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[HY000] [1040] Too many connections in /home/inboxmailers/public_html/mark_lop_cross_pollination/lib/mySql.class.php:20
+Stack trace:
+#0 /home/inboxmailers/public_html/mark_lop_cross_pollination/lib/mySql.class.php(20): PDO->__construct('mysql:host=loca...', 'inboxmailers_in...', 'Fltuq(vbLY+n', Array)
+#1 /home/inboxmailers/public_html/mark_lop_cross_pollination/lib/siCommon.class.php(13): mySql->__construct('', '', '', '')
+#2 /home/inboxmailers/public_html/mark_lop_cross_pollination/controllers/inboxmailers_integration/modules/home/controller.php(138): siCommon->__construct()
+#3 /home/inboxmailers/public_html/mark_lop_cross_pollination/cli/inboxmailers_integration/index.php(38) : eval()'d code(1): homeController->callProcessSignal()
+#4 /home/inboxmailers/public_html/mark_lop_cross_pollination/cli/inboxmailers_integration/index.php(38): eval()
+#5 {main}
+  thrown in /home/inboxmailers/public_html/mark_lop_cross_pollination/lib/mySql.class.php on line 20
+[15-Dec-2023 00:37:04 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[HY000] [1040] Too many connections in /home/inboxmailers/public_html/mark_lop_cross_pollination/lib/mySql.class.php:20
+Stack trace:
+#0 /home/inboxmailers/public_html/mark_lop_cross_pollination/lib/mySql.class.php(20): PDO->__construct('mysql:host=loca...', 'inboxmailers_in...', 'Fltuq(vbLY+n', Array)
+#1 /home/inboxmailers/public_html/mark_lop_cross_pollination/lib/siCommon.class.php(13): mySql->__construct('', '', '', '')
+#2 /home/inboxmailers/public_html/mark_lop_cross_pollination/controllers/inboxmailers_integration/modules/home/controller.php(138): siCommon->__construct()
+#3 /home/inboxmailers/public_html/mark_lop_cross_pollination/cli/inboxmailers_integration/index.php(38) : eval()'d code(1): homeController->callProcessSignal()
+#4 /home/inboxmailers/public_html/mark_lop_cross_pollination/cli/inboxmailers_integration/index.php(38): eval()
+#5 {main}
+  thrown in /home/inboxmailers/public_html/mark_lop_cross_pollination/lib/mySql.class.php on line 20
+[17-Dec-2023 00:02:41 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[HY000] [1040] Too many connections in /home/inboxmailers/public_html/mark_lop_cross_pollination/lib/mySql.class.php:20
+Stack trace:
+#0 /home/inboxmailers/public_html/mark_lop_cross_pollination/lib/mySql.class.php(20): PDO->__construct('mysql:host=loca...', 'inboxmailers_in...', 'Fltuq(vbLY+n', Array)
+#1 /home/inboxmailers/public_html/mark_lop_cross_pollination/lib/siCommon.class.php(13): mySql->__construct('localhost', 'inboxmailers_in...', 'Fltuq(vbLY+n', 'inboxmailers_in...')
+#2 /home/inboxmailers/public_html/mark_lop_cross_pollination/lib/users.class.php(19): siCommon->__construct('localhost', 'inboxmailers_in...', 'Fltuq(vbLY+n', 'inboxmailers_in...')
+#3 /home/inboxmailers/public_html/mark_lop_cross_pollination/inc/bootstrap.inc.php(13): users->__construct()
+#4 /home/inboxmailers/public_html/mark_lop_cross_pollination/cli/inboxmailers_integration/index.php(14): require('/home/inboxmail...')
+#5 {main}
+  thrown in /home/inboxmailers/public_html/mark_lop_cross_pollination/lib/mySql.class.php on line 20
+[17-Dec-2023 00:02:42 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[HY000] [1040] Too many connections in /home/inboxmailers/public_html/mark_lop_cross_pollination/lib/mySql.class.php:20
+Stack trace:
+#0 /home/inboxmailers/public_html/mark_lop_cross_pollination/lib/mySql.class.php(20): PDO->__construct('mysql:host=loca...', 'inboxmailers_in...', 'Fltuq(vbLY+n', Array)
+#1 /home/inboxmailers/public_html/mark_lop_cross_pollination/lib/siCommon.class.php(13): mySql->__construct('', '', '', '')
+#2 /home/inboxmailers/public_html/mark_lop_cross_pollination/controllers/inboxmailers_integration/modules/home/controller.php(138): siCommon->__construct()
+#3 /home/inboxmailers/public_html/mark_lop_cross_pollination/cli/inboxmailers_integration/index.php(38) : eval()'d code(1): homeController->callProcessSignal()
+#4 /home/inboxmailers/public_html/mark_lop_cross_pollination/cli/inboxmailers_integration/index.php(38): eval()
+#5 {main}
+  thrown in /home/inboxmailers/public_html/mark_lop_cross_pollination/lib/mySql.class.php on line 20
+[17-Dec-2023 00:02:42 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[HY000] [1040] Too many connections in /home/inboxmailers/public_html/mark_lop_cross_pollination/lib/mySql.class.php:20
+Stack trace:
+#0 /home/inboxmailers/public_html/mark_lop_cross_pollination/lib/mySql.class.php(20): PDO->__construct('mysql:host=loca...', 'inboxmailers_in...', 'Fltuq(vbLY+n', Array)
+#1 /home/inboxmailers/public_html/mark_lop_cross_pollination/lib/siCommon.class.php(13): mySql->__construct('localhost', 'inboxmailers_in...', 'Fltuq(vbLY+n', 'inboxmailers_in...')
+#2 /home/inboxmailers/public_html/mark_lop_cross_pollination/lib/lists.class.php(13): siCommon->__construct('localhost', 'inboxmailers_in...', 'Fltuq(vbLY+n', 'inboxmailers_in...')
+#3 /home/inboxmailers/public_html/mark_lop_cross_pollination/controllers/inboxmailers_integration/modules/home/controller.php(105): lists->__construct(Array)
+#4 /home/inboxmailers/public_html/mark_lop_cross_pollination/cli/inboxmailers_integration/index.php(38) : eval()'d code(1): homeController->callProcessSignal()
+#5 /home/i in /home/inboxmailers/public_html/mark_lop_cross_pollination/lib/mySql.class.php on line 20
+[17-Dec-2023 00:02:43 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[HY000] [1040] Too many connections in /home/inboxmailers/public_html/mark_lop_cross_pollination/lib/mySql.class.php:20
+Stack trace:
+#0 /home/inboxmailers/public_html/mark_lop_cross_pollination/lib/mySql.class.php(20): PDO->__construct('mysql:host=loca...', 'inboxmailers_in...', 'Fltuq(vbLY+n', Array)
+#1 /home/inboxmailers/public_html/mark_lop_cross_pollination/lib/siCommon.class.php(13): mySql->__construct('', '', '', '')
+#2 /home/inboxmailers/public_html/mark_lop_cross_pollination/controllers/inboxmailers_integration/modules/home/controller.php(138): siCommon->__construct()
+#3 /home/inboxmailers/public_html/mark_lop_cross_pollination/cli/inboxmailers_integration/index.php(38) : eval()'d code(1): homeController->callProcessSignal()
+#4 /home/inboxmailers/public_html/mark_lop_cross_pollination/cli/inboxmailers_integration/index.php(38): eval()
+#5 {main}
+  thrown in /home/inboxmailers/public_html/mark_lop_cross_pollination/lib/mySql.class.php on line 20
+[17-Dec-2023 01:14:56 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[HY000] [1040] Too many connections in /home/inboxmailers/public_html/mark_lop_cross_pollination/lib/mySql.class.php:20
+Stack trace:
+#0 /home/inboxmailers/public_html/mark_lop_cross_pollination/lib/mySql.class.php(20): PDO->__construct('mysql:host=loca...', 'inboxmailers_in...', 'Fltuq(vbLY+n', Array)
+#1 /home/inboxmailers/public_html/mark_lop_cross_pollination/lib/siCommon.class.php(13): mySql->__construct('localhost', 'inboxmailers_in...', 'Fltuq(vbLY+n', 'inboxmailers_in...')
+#2 /home/inboxmailers/public_html/mark_lop_cross_pollination/lib/lists.class.php(13): siCommon->__construct('localhost', 'inboxmailers_in...', 'Fltuq(vbLY+n', 'inboxmailers_in...')
+#3 /home/inboxmailers/public_html/mark_lop_cross_pollination/controllers/inboxmailers_integration/modules/home/controller.php(105): lists->__construct(Array)
+#4 /home/inboxmailers/public_html/mark_lop_cross_pollination/cli/inboxmailers_integration/index.php(38) : eval()'d code(1): homeController->callProcessSignal()
+#5 /home/i in /home/inboxmailers/public_html/mark_lop_cross_pollination/lib/mySql.class.php on line 20
+[17-Dec-2023 01:14:57 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[HY000] [1040] Too many connections in /home/inboxmailers/public_html/mark_lop_cross_pollination/lib/mySql.class.php:20
+Stack trace:
+#0 /home/inboxmailers/public_html/mark_lop_cross_pollination/lib/mySql.class.php(20): PDO->__construct('mysql:host=loca...', 'inboxmailers_in...', 'Fltuq(vbLY+n', Array)
+#1 /home/inboxmailers/public_html/mark_lop_cross_pollination/lib/siCommon.class.php(13): mySql->__construct('', '', '', '')
+#2 /home/inboxmailers/public_html/mark_lop_cross_pollination/controllers/inboxmailers_integration/modules/home/controller.php(138): siCommon->__construct()
+#3 /home/inboxmailers/public_html/mark_lop_cross_pollination/cli/inboxmailers_integration/index.php(38) : eval()'d code(1): homeController->callProcessSignal()
+#4 /home/inboxmailers/public_html/mark_lop_cross_pollination/cli/inboxmailers_integration/index.php(38): eval()
+#5 {main}
+  thrown in /home/inboxmailers/public_html/mark_lop_cross_pollination/lib/mySql.class.php on line 20
+[17-Dec-2023 01:14:57 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[HY000] [1040] Too many connections in /home/inboxmailers/public_html/mark_lop_cross_pollination/lib/mySql.class.php:20
+Stack trace:
+#0 /home/inboxmailers/public_html/mark_lop_cross_pollination/lib/mySql.class.php(20): PDO->__construct('mysql:host=loca...', 'inboxmailers_in...', 'Fltuq(vbLY+n', Array)
+#1 /home/inboxmailers/public_html/mark_lop_cross_pollination/lib/siCommon.class.php(13): mySql->__construct('', '', '', '')
+#2 /home/inboxmailers/public_html/mark_lop_cross_pollination/controllers/inboxmailers_integration/modules/home/controller.php(138): siCommon->__construct()
+#3 /home/inboxmailers/public_html/mark_lop_cross_pollination/cli/inboxmailers_integration/index.php(38) : eval()'d code(1): homeController->callProcessSignal()
+#4 /home/inboxmailers/public_html/mark_lop_cross_pollination/cli/inboxmailers_integration/index.php(38): eval()
+#5 {main}
+  thrown in /home/inboxmailers/public_html/mark_lop_cross_pollination/lib/mySql.class.php on line 20
+[18-Dec-2023 00:02:55 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[HY000] [1040] Too many connections in /home/inboxmailers/public_html/mark_lop_cross_pollination/lib/mySql.class.php:20
+Stack trace:
+#0 /home/inboxmailers/public_html/mark_lop_cross_pollination/lib/mySql.class.php(20): PDO->__construct('mysql:host=loca...', 'inboxmailers_in...', 'Fltuq(vbLY+n', Array)
+#1 /home/inboxmailers/public_html/mark_lop_cross_pollination/lib/siCommon.class.php(13): mySql->__construct('localhost', 'inboxmailers_in...', 'Fltuq(vbLY+n', 'inboxmailers_in...')
+#2 /home/inboxmailers/public_html/mark_lop_cross_pollination/lib/lists.class.php(13): siCommon->__construct('localhost', 'inboxmailers_in...', 'Fltuq(vbLY+n', 'inboxmailers_in...')
+#3 /home/inboxmailers/public_html/mark_lop_cross_pollination/controllers/inboxmailers_integration/modules/home/controller.php(105): lists->__construct(Array)
+#4 /home/inboxmailers/public_html/mark_lop_cross_pollination/cli/inboxmailers_integration/index.php(38) : eval()'d code(1): homeController->callProcessSignal()
+#5 /home/i in /home/inboxmailers/public_html/mark_lop_cross_pollination/lib/mySql.class.php on line 20
+[18-Dec-2023 00:02:57 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[HY000] [1040] Too many connections in /home/inboxmailers/public_html/mark_lop_cross_pollination/lib/mySql.class.php:20
+Stack trace:
+#0 /home/inboxmailers/public_html/mark_lop_cross_pollination/lib/mySql.class.php(20): PDO->__construct('mysql:host=loca...', 'inboxmailers_in...', 'Fltuq(vbLY+n', Array)
+#1 /home/inboxmailers/public_html/mark_lop_cross_pollination/lib/siCommon.class.php(13): mySql->__construct('', '', '', '')
+#2 /home/inboxmailers/public_html/mark_lop_cross_pollination/controllers/inboxmailers_integration/modules/home/controller.php(138): siCommon->__construct()
+#3 /home/inboxmailers/public_html/mark_lop_cross_pollination/cli/inboxmailers_integration/index.php(38) : eval()'d code(1): homeController->callProcessSignal()
+#4 /home/inboxmailers/public_html/mark_lop_cross_pollination/cli/inboxmailers_integration/index.php(38): eval()
+#5 {main}
+  thrown in /home/inboxmailers/public_html/mark_lop_cross_pollination/lib/mySql.class.php on line 20
+[18-Dec-2023 00:07:43 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[HY000] [1040] Too many connections in /home/inboxmailers/public_html/mark_lop_cross_pollination/lib/mySql.class.php:20
+Stack trace:
+#0 /home/inboxmailers/public_html/mark_lop_cross_pollination/lib/mySql.class.php(20): PDO->__construct('mysql:host=loca...', 'inboxmailers_in...', 'Fltuq(vbLY+n', Array)
+#1 /home/inboxmailers/public_html/mark_lop_cross_pollination/lib/siCommon.class.php(13): mySql->__construct('localhost', 'inboxmailers_in...', 'Fltuq(vbLY+n', 'inboxmailers_in...')
+#2 /home/inboxmailers/public_html/mark_lop_cross_pollination/lib/users.class.php(19): siCommon->__construct('localhost', 'inboxmailers_in...', 'Fltuq(vbLY+n', 'inboxmailers_in...')
+#3 /home/inboxmailers/public_html/mark_lop_cross_pollination/inc/bootstrap.inc.php(13): users->__construct()
+#4 /home/inboxmailers/public_html/mark_lop_cross_pollination/cli/inboxmailers_integration/index.php(14): require('/home/inboxmail...')
+#5 {main}
+  thrown in /home/inboxmailers/public_html/mark_lop_cross_pollination/lib/mySql.class.php on line 20
+[18-Dec-2023 00:07:43 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[HY000] [1040] Too many connections in /home/inboxmailers/public_html/mark_lop_cross_pollination/lib/mySql.class.php:20
+Stack trace:
+#0 /home/inboxmailers/public_html/mark_lop_cross_pollination/lib/mySql.class.php(20): PDO->__construct('mysql:host=loca...', 'inboxmailers_in...', 'Fltuq(vbLY+n', Array)
+#1 /home/inboxmailers/public_html/mark_lop_cross_pollination/lib/siCommon.class.php(13): mySql->__construct('localhost', 'inboxmailers_in...', 'Fltuq(vbLY+n', 'inboxmailers_in...')
+#2 /home/inboxmailers/public_html/mark_lop_cross_pollination/lib/lists.class.php(13): siCommon->__construct('localhost', 'inboxmailers_in...', 'Fltuq(vbLY+n', 'inboxmailers_in...')
+#3 /home/inboxmailers/public_html/mark_lop_cross_pollination/controllers/inboxmailers_integration/modules/home/controller.php(105): lists->__construct(Array)
+#4 /home/inboxmailers/public_html/mark_lop_cross_pollination/cli/inboxmailers_integration/index.php(38) : eval()'d code(1): homeController->callProcessSignal()
+#5 /home/i in /home/inboxmailers/public_html/mark_lop_cross_pollination/lib/mySql.class.php on line 20
+[18-Dec-2023 00:07:43 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[HY000] [1040] Too many connections in /home/inboxmailers/public_html/mark_lop_cross_pollination/lib/mySql.class.php:20
+Stack trace:
+#0 /home/inboxmailers/public_html/mark_lop_cross_pollination/lib/mySql.class.php(20): PDO->__construct('mysql:host=loca...', 'inboxmailers_in...', 'Fltuq(vbLY+n', Array)
+#1 /home/inboxmailers/public_html/mark_lop_cross_pollination/lib/siCommon.class.php(13): mySql->__construct('', '', '', '')
+#2 /home/inboxmailers/public_html/mark_lop_cross_pollination/controllers/inboxmailers_integration/modules/home/controller.php(138): siCommon->__construct()
+#3 /home/inboxmailers/public_html/mark_lop_cross_pollination/cli/inboxmailers_integration/index.php(38) : eval()'d code(1): homeController->callProcessSignal()
+#4 /home/inboxmailers/public_html/mark_lop_cross_pollination/cli/inboxmailers_integration/index.php(38): eval()
+#5 {main}
+  thrown in /home/inboxmailers/public_html/mark_lop_cross_pollination/lib/mySql.class.php on line 20
+[18-Dec-2023 00:07:44 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[HY000] [1040] Too many connections in /home/inboxmailers/public_html/mark_lop_cross_pollination/lib/mySql.class.php:20
+Stack trace:
+#0 /home/inboxmailers/public_html/mark_lop_cross_pollination/lib/mySql.class.php(20): PDO->__construct('mysql:host=loca...', 'inboxmailers_in...', 'Fltuq(vbLY+n', Array)
+#1 /home/inboxmailers/public_html/mark_lop_cross_pollination/lib/siCommon.class.php(13): mySql->__construct('', '', '', '')
+#2 /home/inboxmailers/public_html/mark_lop_cross_pollination/controllers/inboxmailers_integration/modules/home/controller.php(138): siCommon->__construct()
+#3 /home/inboxmailers/public_html/mark_lop_cross_pollination/cli/inboxmailers_integration/index.php(38) : eval()'d code(1): homeController->callProcessSignal()
+#4 /home/inboxmailers/public_html/mark_lop_cross_pollination/cli/inboxmailers_integration/index.php(38): eval()
+#5 {main}
+  thrown in /home/inboxmailers/public_html/mark_lop_cross_pollination/lib/mySql.class.php on line 20
+[18-Dec-2023 00:07:46 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[HY000] [1040] Too many connections in /home/inboxmailers/public_html/mark_lop_cross_pollination/lib/mySql.class.php:20
+Stack trace:
+#0 /home/inboxmailers/public_html/mark_lop_cross_pollination/lib/mySql.class.php(20): PDO->__construct('mysql:host=loca...', 'inboxmailers_in...', 'Fltuq(vbLY+n', Array)
+#1 /home/inboxmailers/public_html/mark_lop_cross_pollination/lib/siCommon.class.php(13): mySql->__construct('', '', '', '')
+#2 /home/inboxmailers/public_html/mark_lop_cross_pollination/controllers/inboxmailers_integration/modules/home/controller.php(138): siCommon->__construct()
+#3 /home/inboxmailers/public_html/mark_lop_cross_pollination/cli/inboxmailers_integration/index.php(38) : eval()'d code(1): homeController->callProcessSignal()
+#4 /home/inboxmailers/public_html/mark_lop_cross_pollination/cli/inboxmailers_integration/index.php(38): eval()
+#5 {main}
+  thrown in /home/inboxmailers/public_html/mark_lop_cross_pollination/lib/mySql.class.php on line 20
+[18-Dec-2023 00:07:46 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[HY000] [1040] Too many connections in /home/inboxmailers/public_html/mark_lop_cross_pollination/lib/campaigns.class.php:19
+Stack trace:
+#0 /home/inboxmailers/public_html/mark_lop_cross_pollination/lib/campaigns.class.php(19): PDO->__construct('mysql:host=loca...', 'inboxmailers_in...', 'Fltuq(vbLY+n', Array)
+#1 /home/inboxmailers/public_html/mark_lop_cross_pollination/controllers/inboxmailers_integration/modules/home/controller.php(83): campaigns->__construct()
+#2 /home/inboxmailers/public_html/mark_lop_cross_pollination/cli/inboxmailers_integration/index.php(38) : eval()'d code(1): homeController->callProcessSignal()
+#3 /home/inboxmailers/public_html/mark_lop_cross_pollination/cli/inboxmailers_integration/index.php(38): eval()
+#4 {main}
+  thrown in /home/inboxmailers/public_html/mark_lop_cross_pollination/lib/campaigns.class.php on line 19
+[18-Dec-2023 00:07:46 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[HY000] [1040] Too many connections in /home/inboxmailers/public_html/mark_lop_cross_pollination/lib/mySql.class.php:20
+Stack trace:
+#0 /home/inboxmailers/public_html/mark_lop_cross_pollination/lib/mySql.class.php(20): PDO->__construct('mysql:host=loca...', 'inboxmailers_in...', 'Fltuq(vbLY+n', Array)
+#1 /home/inboxmailers/public_html/mark_lop_cross_pollination/lib/siCommon.class.php(13): mySql->__construct('', '', '', '')
+#2 /home/inboxmailers/public_html/mark_lop_cross_pollination/controllers/inboxmailers_integration/modules/home/controller.php(138): siCommon->__construct()
+#3 /home/inboxmailers/public_html/mark_lop_cross_pollination/cli/inboxmailers_integration/index.php(38) : eval()'d code(1): homeController->callProcessSignal()
+#4 /home/inboxmailers/public_html/mark_lop_cross_pollination/cli/inboxmailers_integration/index.php(38): eval()
+#5 {main}
+  thrown in /home/inboxmailers/public_html/mark_lop_cross_pollination/lib/mySql.class.php on line 20
+[18-Dec-2023 00:12:35 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[HY000] [1040] Too many connections in /home/inboxmailers/public_html/mark_lop_cross_pollination/lib/mySql.class.php:20
+Stack trace:
+#0 /home/inboxmailers/public_html/mark_lop_cross_pollination/lib/mySql.class.php(20): PDO->__construct('mysql:host=loca...', 'inboxmailers_in...', 'Fltuq(vbLY+n', Array)
+#1 /home/inboxmailers/public_html/mark_lop_cross_pollination/lib/siCommon.class.php(13): mySql->__construct('', '', '', '')
+#2 /home/inboxmailers/public_html/mark_lop_cross_pollination/controllers/inboxmailers_integration/modules/home/controller.php(138): siCommon->__construct()
+#3 /home/inboxmailers/public_html/mark_lop_cross_pollination/cli/inboxmailers_integration/index.php(38) : eval()'d code(1): homeController->callProcessSignal()
+#4 /home/inboxmailers/public_html/mark_lop_cross_pollination/cli/inboxmailers_integration/index.php(38): eval()
+#5 {main}
+  thrown in /home/inboxmailers/public_html/mark_lop_cross_pollination/lib/mySql.class.php on line 20
+[18-Dec-2023 00:12:35 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[HY000] [1040] Too many connections in /home/inboxmailers/public_html/mark_lop_cross_pollination/lib/mySql.class.php:20
+Stack trace:
+#0 /home/inboxmailers/public_html/mark_lop_cross_pollination/lib/mySql.class.php(20): PDO->__construct('mysql:host=loca...', 'inboxmailers_in...', 'Fltuq(vbLY+n', Array)
+#1 /home/inboxmailers/public_html/mark_lop_cross_pollination/lib/siCommon.class.php(13): mySql->__construct('', '', '', '')
+#2 /home/inboxmailers/public_html/mark_lop_cross_pollination/controllers/inboxmailers_integration/modules/home/controller.php(138): siCommon->__construct()
+#3 /home/inboxmailers/public_html/mark_lop_cross_pollination/cli/inboxmailers_integration/index.php(38) : eval()'d code(1): homeController->callProcessSignal()
+#4 /home/inboxmailers/public_html/mark_lop_cross_pollination/cli/inboxmailers_integration/index.php(38): eval()
+#5 {main}
+  thrown in /home/inboxmailers/public_html/mark_lop_cross_pollination/lib/mySql.class.php on line 20
+[18-Dec-2023 00:12:36 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[HY000] [1040] Too many connections in /home/inboxmailers/public_html/mark_lop_cross_pollination/lib/mySql.class.php:20
+Stack trace:
+#0 /home/inboxmailers/public_html/mark_lop_cross_pollination/lib/mySql.class.php(20): PDO->__construct('mysql:host=loca...', 'inboxmailers_in...', 'Fltuq(vbLY+n', Array)
+#1 /home/inboxmailers/public_html/mark_lop_cross_pollination/lib/siCommon.class.php(13): mySql->__construct('localhost', 'inboxmailers_in...', 'Fltuq(vbLY+n', 'inboxmailers_in...')
+#2 /home/inboxmailers/public_html/mark_lop_cross_pollination/lib/lists.class.php(13): siCommon->__construct('localhost', 'inboxmailers_in...', 'Fltuq(vbLY+n', 'inboxmailers_in...')
+#3 /home/inboxmailers/public_html/mark_lop_cross_pollination/controllers/inboxmailers_integration/modules/home/controller.php(105): lists->__construct(Array)
+#4 /home/inboxmailers/public_html/mark_lop_cross_pollination/cli/inboxmailers_integration/index.php(38) : eval()'d code(1): homeController->callProcessSignal()
+#5 /home/i in /home/inboxmailers/public_html/mark_lop_cross_pollination/lib/mySql.class.php on line 20
+[18-Dec-2023 00:12:37 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[HY000] [1040] Too many connections in /home/inboxmailers/public_html/mark_lop_cross_pollination/lib/mySql.class.php:20
+Stack trace:
+#0 /home/inboxmailers/public_html/mark_lop_cross_pollination/lib/mySql.class.php(20): PDO->__construct('mysql:host=loca...', 'inboxmailers_in...', 'Fltuq(vbLY+n', Array)
+#1 /home/inboxmailers/public_html/mark_lop_cross_pollination/lib/siCommon.class.php(13): mySql->__construct('', '', '', '')
+#2 /home/inboxmailers/public_html/mark_lop_cross_pollination/controllers/inboxmailers_integration/modules/home/controller.php(138): siCommon->__construct()
+#3 /home/inboxmailers/public_html/mark_lop_cross_pollination/cli/inboxmailers_integration/index.php(38) : eval()'d code(1): homeController->callProcessSignal()
+#4 /home/inboxmailers/public_html/mark_lop_cross_pollination/cli/inboxmailers_integration/index.php(38): eval()
+#5 {main}
+  thrown in /home/inboxmailers/public_html/mark_lop_cross_pollination/lib/mySql.class.php on line 20
+[18-Dec-2023 00:12:38 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[HY000] [1040] Too many connections in /home/inboxmailers/public_html/mark_lop_cross_pollination/lib/mySql.class.php:20
+Stack trace:
+#0 /home/inboxmailers/public_html/mark_lop_cross_pollination/lib/mySql.class.php(20): PDO->__construct('mysql:host=loca...', 'inboxmailers_in...', 'Fltuq(vbLY+n', Array)
+#1 /home/inboxmailers/public_html/mark_lop_cross_pollination/lib/siCommon.class.php(13): mySql->__construct('', '', '', '')
+#2 /home/inboxmailers/public_html/mark_lop_cross_pollination/controllers/inboxmailers_integration/modules/home/controller.php(138): siCommon->__construct()
+#3 /home/inboxmailers/public_html/mark_lop_cross_pollination/cli/inboxmailers_integration/index.php(38) : eval()'d code(1): homeController->callProcessSignal()
+#4 /home/inboxmailers/public_html/mark_lop_cross_pollination/cli/inboxmailers_integration/index.php(38): eval()
+#5 {main}
+  thrown in /home/inboxmailers/public_html/mark_lop_cross_pollination/lib/mySql.class.php on line 20
+[18-Dec-2023 00:12:38 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[HY000] [1040] Too many connections in /home/inboxmailers/public_html/mark_lop_cross_pollination/lib/mySql.class.php:20
+Stack trace:
+#0 /home/inboxmailers/public_html/mark_lop_cross_pollination/lib/mySql.class.php(20): PDO->__construct('mysql:host=loca...', 'inboxmailers_in...', 'Fltuq(vbLY+n', Array)
+#1 /home/inboxmailers/public_html/mark_lop_cross_pollination/lib/siCommon.class.php(13): mySql->__construct('', '', '', '')
+#2 /home/inboxmailers/public_html/mark_lop_cross_pollination/controllers/inboxmailers_integration/modules/home/controller.php(138): siCommon->__construct()
+#3 /home/inboxmailers/public_html/mark_lop_cross_pollination/cli/inboxmailers_integration/index.php(38) : eval()'d code(1): homeController->callProcessSignal()
+#4 /home/inboxmailers/public_html/mark_lop_cross_pollination/cli/inboxmailers_integration/index.php(38): eval()
+#5 {main}
+  thrown in /home/inboxmailers/public_html/mark_lop_cross_pollination/lib/mySql.class.php on line 20
+[18-Dec-2023 00:12:40 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[HY000] [1040] Too many connections in /home/inboxmailers/public_html/mark_lop_cross_pollination/lib/mySql.class.php:20
+Stack trace:
+#0 /home/inboxmailers/public_html/mark_lop_cross_pollination/lib/mySql.class.php(20): PDO->__construct('mysql:host=loca...', 'inboxmailers_in...', 'Fltuq(vbLY+n', Array)
+#1 /home/inboxmailers/public_html/mark_lop_cross_pollination/lib/siCommon.class.php(13): mySql->__construct('localhost', 'inboxmailers_in...', 'Fltuq(vbLY+n', 'inboxmailers_in...')
+#2 /home/inboxmailers/public_html/mark_lop_cross_pollination/lib/lists.class.php(13): siCommon->__construct('localhost', 'inboxmailers_in...', 'Fltuq(vbLY+n', 'inboxmailers_in...')
+#3 /home/inboxmailers/public_html/mark_lop_cross_pollination/controllers/inboxmailers_integration/modules/home/controller.php(105): lists->__construct(Array)
+#4 /home/inboxmailers/public_html/mark_lop_cross_pollination/cli/inboxmailers_integration/index.php(38) : eval()'d code(1): homeController->callProcessSignal()
+#5 /home/i in /home/inboxmailers/public_html/mark_lop_cross_pollination/lib/mySql.class.php on line 20
+[18-Dec-2023 00:12:41 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[HY000] [1040] Too many connections in /home/inboxmailers/public_html/mark_lop_cross_pollination/lib/mySql.class.php:20
+Stack trace:
+#0 /home/inboxmailers/public_html/mark_lop_cross_pollination/lib/mySql.class.php(20): PDO->__construct('mysql:host=loca...', 'inboxmailers_in...', 'Fltuq(vbLY+n', Array)
+#1 /home/inboxmailers/public_html/mark_lop_cross_pollination/lib/siCommon.class.php(13): mySql->__construct('', '', '', '')
+#2 /home/inboxmailers/public_html/mark_lop_cross_pollination/controllers/inboxmailers_integration/modules/home/controller.php(138): siCommon->__construct()
+#3 /home/inboxmailers/public_html/mark_lop_cross_pollination/cli/inboxmailers_integration/index.php(38) : eval()'d code(1): homeController->callProcessSignal()
+#4 /home/inboxmailers/public_html/mark_lop_cross_pollination/cli/inboxmailers_integration/index.php(38): eval()
+#5 {main}
+  thrown in /home/inboxmailers/public_html/mark_lop_cross_pollination/lib/mySql.class.php on line 20
+[18-Dec-2023 00:12:42 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[HY000] [1040] Too many connections in /home/inboxmailers/public_html/mark_lop_cross_pollination/lib/campaigns.class.php:19
+Stack trace:
+#0 /home/inboxmailers/public_html/mark_lop_cross_pollination/lib/campaigns.class.php(19): PDO->__construct('mysql:host=loca...', 'inboxmailers_in...', 'Fltuq(vbLY+n', Array)
+#1 /home/inboxmailers/public_html/mark_lop_cross_pollination/controllers/inboxmailers_integration/modules/home/controller.php(83): campaigns->__construct()
+#2 /home/inboxmailers/public_html/mark_lop_cross_pollination/cli/inboxmailers_integration/index.php(38) : eval()'d code(1): homeController->callProcessSignal()
+#3 /home/inboxmailers/public_html/mark_lop_cross_pollination/cli/inboxmailers_integration/index.php(38): eval()
+#4 {main}
+  thrown in /home/inboxmailers/public_html/mark_lop_cross_pollination/lib/campaigns.class.php on line 19
+[18-Dec-2023 00:12:42 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[HY000] [1040] Too many connections in /home/inboxmailers/public_html/mark_lop_cross_pollination/lib/mySql.class.php:20
+Stack trace:
+#0 /home/inboxmailers/public_html/mark_lop_cross_pollination/lib/mySql.class.php(20): PDO->__construct('mysql:host=loca...', 'inboxmailers_in...', 'Fltuq(vbLY+n', Array)
+#1 /home/inboxmailers/public_html/mark_lop_cross_pollination/lib/siCommon.class.php(13): mySql->__construct('', '', '', '')
+#2 /home/inboxmailers/public_html/mark_lop_cross_pollination/controllers/inboxmailers_integration/modules/home/controller.php(138): siCommon->__construct()
+#3 /home/inboxmailers/public_html/mark_lop_cross_pollination/cli/inboxmailers_integration/index.php(38) : eval()'d code(1): homeController->callProcessSignal()
+#4 /home/inboxmailers/public_html/mark_lop_cross_pollination/cli/inboxmailers_integration/index.php(38): eval()
+#5 {main}
+  thrown in /home/inboxmailers/public_html/mark_lop_cross_pollination/lib/mySql.class.php on line 20
+[18-Dec-2023 00:39:20 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[HY000] [1040] Too many connections in /home/inboxmailers/public_html/mark_lop_cross_pollination/lib/mySql.class.php:20
+Stack trace:
+#0 /home/inboxmailers/public_html/mark_lop_cross_pollination/lib/mySql.class.php(20): PDO->__construct('mysql:host=loca...', 'inboxmailers_in...', 'Fltuq(vbLY+n', Array)
+#1 /home/inboxmailers/public_html/mark_lop_cross_pollination/lib/siCommon.class.php(13): mySql->__construct('', '', '', '')
+#2 /home/inboxmailers/public_html/mark_lop_cross_pollination/controllers/inboxmailers_integration/modules/home/controller.php(138): siCommon->__construct()
+#3 /home/inboxmailers/public_html/mark_lop_cross_pollination/cli/inboxmailers_integration/index.php(38) : eval()'d code(1): homeController->callProcessSignal()
+#4 /home/inboxmailers/public_html/mark_lop_cross_pollination/cli/inboxmailers_integration/index.php(38): eval()
+#5 {main}
+  thrown in /home/inboxmailers/public_html/mark_lop_cross_pollination/lib/mySql.class.php on line 20
+[18-Dec-2023 01:04:57 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[HY000] [1040] Too many connections in /home/inboxmailers/public_html/mark_lop_cross_pollination/lib/mySql.class.php:20
+Stack trace:
+#0 /home/inboxmailers/public_html/mark_lop_cross_pollination/lib/mySql.class.php(20): PDO->__construct('mysql:host=loca...', 'inboxmailers_in...', 'Fltuq(vbLY+n', Array)
+#1 /home/inboxmailers/public_html/mark_lop_cross_pollination/lib/siCommon.class.php(13): mySql->__construct('localhost', 'inboxmailers_in...', 'Fltuq(vbLY+n', 'inboxmailers_in...')
+#2 /home/inboxmailers/public_html/mark_lop_cross_pollination/lib/lists.class.php(13): siCommon->__construct('localhost', 'inboxmailers_in...', 'Fltuq(vbLY+n', 'inboxmailers_in...')
+#3 /home/inboxmailers/public_html/mark_lop_cross_pollination/controllers/inboxmailers_integration/modules/home/controller.php(105): lists->__construct(Array)
+#4 /home/inboxmailers/public_html/mark_lop_cross_pollination/cli/inboxmailers_integration/index.php(38) : eval()'d code(1): homeController->callProcessSignal()
+#5 /home/i in /home/inboxmailers/public_html/mark_lop_cross_pollination/lib/mySql.class.php on line 20
+[18-Dec-2023 01:04:57 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[HY000] [1040] Too many connections in /home/inboxmailers/public_html/mark_lop_cross_pollination/lib/mySql.class.php:20
+Stack trace:
+#0 /home/inboxmailers/public_html/mark_lop_cross_pollination/lib/mySql.class.php(20): PDO->__construct('mysql:host=loca...', 'inboxmailers_in...', 'Fltuq(vbLY+n', Array)
+#1 /home/inboxmailers/public_html/mark_lop_cross_pollination/lib/siCommon.class.php(13): mySql->__construct('localhost', 'inboxmailers_in...', 'Fltuq(vbLY+n', 'inboxmailers_in...')
+#2 /home/inboxmailers/public_html/mark_lop_cross_pollination/lib/lists.class.php(13): siCommon->__construct('localhost', 'inboxmailers_in...', 'Fltuq(vbLY+n', 'inboxmailers_in...')
+#3 /home/inboxmailers/public_html/mark_lop_cross_pollination/controllers/inboxmailers_integration/modules/home/controller.php(105): lists->__construct(Array)
+#4 /home/inboxmailers/public_html/mark_lop_cross_pollination/cli/inboxmailers_integration/index.php(38) : eval()'d code(1): homeController->callProcessSignal()
+#5 /home/i in /home/inboxmailers/public_html/mark_lop_cross_pollination/lib/mySql.class.php on line 20
+[18-Dec-2023 01:04:57 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[HY000] [1040] Too many connections in /home/inboxmailers/public_html/mark_lop_cross_pollination/lib/mySql.class.php:20
+Stack trace:
+#0 /home/inboxmailers/public_html/mark_lop_cross_pollination/lib/mySql.class.php(20): PDO->__construct('mysql:host=loca...', 'inboxmailers_in...', 'Fltuq(vbLY+n', Array)
+#1 /home/inboxmailers/public_html/mark_lop_cross_pollination/lib/siCommon.class.php(13): mySql->__construct('', '', '', '')
+#2 /home/inboxmailers/public_html/mark_lop_cross_pollination/controllers/inboxmailers_integration/modules/home/controller.php(138): siCommon->__construct()
+#3 /home/inboxmailers/public_html/mark_lop_cross_pollination/cli/inboxmailers_integration/index.php(38) : eval()'d code(1): homeController->callProcessSignal()
+#4 /home/inboxmailers/public_html/mark_lop_cross_pollination/cli/inboxmailers_integration/index.php(38): eval()
+#5 {main}
+  thrown in /home/inboxmailers/public_html/mark_lop_cross_pollination/lib/mySql.class.php on line 20
+[18-Dec-2023 02:13:25 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[HY000] [1040] Too many connections in /home/inboxmailers/public_html/mark_lop_cross_pollination/lib/mySql.class.php:20
+Stack trace:
+#0 /home/inboxmailers/public_html/mark_lop_cross_pollination/lib/mySql.class.php(20): PDO->__construct('mysql:host=loca...', 'inboxmailers_in...', 'Fltuq(vbLY+n', Array)
+#1 /home/inboxmailers/public_html/mark_lop_cross_pollination/lib/siCommon.class.php(13): mySql->__construct('localhost', 'inboxmailers_in...', 'Fltuq(vbLY+n', 'inboxmailers_in...')
+#2 /home/inboxmailers/public_html/mark_lop_cross_pollination/lib/lists.class.php(13): siCommon->__construct('localhost', 'inboxmailers_in...', 'Fltuq(vbLY+n', 'inboxmailers_in...')
+#3 /home/inboxmailers/public_html/mark_lop_cross_pollination/controllers/inboxmailers_integration/modules/home/controller.php(105): lists->__construct(Array)
+#4 /home/inboxmailers/public_html/mark_lop_cross_pollination/cli/inboxmailers_integration/index.php(38) : eval()'d code(1): homeController->callProcessSignal()
+#5 /home/i in /home/inboxmailers/public_html/mark_lop_cross_pollination/lib/mySql.class.php on line 20
+[18-Dec-2023 02:13:25 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[HY000] [1040] Too many connections in /home/inboxmailers/public_html/mark_lop_cross_pollination/lib/mySql.class.php:20
+Stack trace:
+#0 /home/inboxmailers/public_html/mark_lop_cross_pollination/lib/mySql.class.php(20): PDO->__construct('mysql:host=loca...', 'inboxmailers_in...', 'Fltuq(vbLY+n', Array)
+#1 /home/inboxmailers/public_html/mark_lop_cross_pollination/lib/siCommon.class.php(13): mySql->__construct('', '', '', '')
+#2 /home/inboxmailers/public_html/mark_lop_cross_pollination/controllers/inboxmailers_integration/modules/home/controller.php(138): siCommon->__construct()
+#3 /home/inboxmailers/public_html/mark_lop_cross_pollination/cli/inboxmailers_integration/index.php(38) : eval()'d code(1): homeController->callProcessSignal()
+#4 /home/inboxmailers/public_html/mark_lop_cross_pollination/cli/inboxmailers_integration/index.php(38): eval()
+#5 {main}
+  thrown in /home/inboxmailers/public_html/mark_lop_cross_pollination/lib/mySql.class.php on line 20
+[18-Dec-2023 02:13:26 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[HY000] [1040] Too many connections in /home/inboxmailers/public_html/mark_lop_cross_pollination/lib/mySql.class.php:20
+Stack trace:
+#0 /home/inboxmailers/public_html/mark_lop_cross_pollination/lib/mySql.class.php(20): PDO->__construct('mysql:host=loca...', 'inboxmailers_in...', 'Fltuq(vbLY+n', Array)
+#1 /home/inboxmailers/public_html/mark_lop_cross_pollination/lib/siCommon.class.php(13): mySql->__construct('', '', '', '')
+#2 /home/inboxmailers/public_html/mark_lop_cross_pollination/controllers/inboxmailers_integration/modules/home/controller.php(138): siCommon->__construct()
+#3 /home/inboxmailers/public_html/mark_lop_cross_pollination/cli/inboxmailers_integration/index.php(38) : eval()'d code(1): homeController->callProcessSignal()
+#4 /home/inboxmailers/public_html/mark_lop_cross_pollination/cli/inboxmailers_integration/index.php(38): eval()
+#5 {main}
+  thrown in /home/inboxmailers/public_html/mark_lop_cross_pollination/lib/mySql.class.php on line 20
+[18-Dec-2023 02:13:27 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[HY000] [1040] Too many connections in /home/inboxmailers/public_html/mark_lop_cross_pollination/lib/mySql.class.php:20
+Stack trace:
+#0 /home/inboxmailers/public_html/mark_lop_cross_pollination/lib/mySql.class.php(20): PDO->__construct('mysql:host=loca...', 'inboxmailers_in...', 'Fltuq(vbLY+n', Array)
+#1 /home/inboxmailers/public_html/mark_lop_cross_pollination/lib/siCommon.class.php(13): mySql->__construct('', '', '', '')
+#2 /home/inboxmailers/public_html/mark_lop_cross_pollination/controllers/inboxmailers_integration/modules/home/controller.php(138): siCommon->__construct()
+#3 /home/inboxmailers/public_html/mark_lop_cross_pollination/cli/inboxmailers_integration/index.php(38) : eval()'d code(1): homeController->callProcessSignal()
+#4 /home/inboxmailers/public_html/mark_lop_cross_pollination/cli/inboxmailers_integration/index.php(38): eval()
+#5 {main}
+  thrown in /home/inboxmailers/public_html/mark_lop_cross_pollination/lib/mySql.class.php on line 20
+[18-Dec-2023 02:13:27 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[HY000] [1040] Too many connections in /home/inboxmailers/public_html/mark_lop_cross_pollination/lib/mySql.class.php:20
+Stack trace:
+#0 /home/inboxmailers/public_html/mark_lop_cross_pollination/lib/mySql.class.php(20): PDO->__construct('mysql:host=loca...', 'inboxmailers_in...', 'Fltuq(vbLY+n', Array)
+#1 /home/inboxmailers/public_html/mark_lop_cross_pollination/lib/siCommon.class.php(13): mySql->__construct('', '', '', '')
+#2 /home/inboxmailers/public_html/mark_lop_cross_pollination/controllers/inboxmailers_integration/modules/home/controller.php(138): siCommon->__construct()
+#3 /home/inboxmailers/public_html/mark_lop_cross_pollination/cli/inboxmailers_integration/index.php(38) : eval()'d code(1): homeController->callProcessSignal()
+#4 /home/inboxmailers/public_html/mark_lop_cross_pollination/cli/inboxmailers_integration/index.php(38): eval()
+#5 {main}
+  thrown in /home/inboxmailers/public_html/mark_lop_cross_pollination/lib/mySql.class.php on line 20
+[18-Dec-2023 02:13:27 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[HY000] [1040] Too many connections in /home/inboxmailers/public_html/mark_lop_cross_pollination/lib/mySql.class.php:20
+Stack trace:
+#0 /home/inboxmailers/public_html/mark_lop_cross_pollination/lib/mySql.class.php(20): PDO->__construct('mysql:host=loca...', 'inboxmailers_in...', 'Fltuq(vbLY+n', Array)
+#1 /home/inboxmailers/public_html/mark_lop_cross_pollination/lib/siCommon.class.php(13): mySql->__construct('', '', '', '')
+#2 /home/inboxmailers/public_html/mark_lop_cross_pollination/controllers/inboxmailers_integration/modules/home/controller.php(138): siCommon->__construct()
+#3 /home/inboxmailers/public_html/mark_lop_cross_pollination/cli/inboxmailers_integration/index.php(38) : eval()'d code(1): homeController->callProcessSignal()
+#4 /home/inboxmailers/public_html/mark_lop_cross_pollination/cli/inboxmailers_integration/index.php(38): eval()
+#5 {main}
+  thrown in /home/inboxmailers/public_html/mark_lop_cross_pollination/lib/mySql.class.php on line 20
+[18-Dec-2023 02:13:29 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[HY000] [1040] Too many connections in /home/inboxmailers/public_html/mark_lop_cross_pollination/lib/mySql.class.php:20
+Stack trace:
+#0 /home/inboxmailers/public_html/mark_lop_cross_pollination/lib/mySql.class.php(20): PDO->__construct('mysql:host=loca...', 'inboxmailers_in...', 'Fltuq(vbLY+n', Array)
+#1 /home/inboxmailers/public_html/mark_lop_cross_pollination/lib/siCommon.class.php(13): mySql->__construct('', '', '', '')
+#2 /home/inboxmailers/public_html/mark_lop_cross_pollination/controllers/inboxmailers_integration/modules/home/controller.php(138): siCommon->__construct()
+#3 /home/inboxmailers/public_html/mark_lop_cross_pollination/cli/inboxmailers_integration/index.php(38) : eval()'d code(1): homeController->callProcessSignal()
+#4 /home/inboxmailers/public_html/mark_lop_cross_pollination/cli/inboxmailers_integration/index.php(38): eval()
+#5 {main}
+  thrown in /home/inboxmailers/public_html/mark_lop_cross_pollination/lib/mySql.class.php on line 20
+[18-Dec-2023 02:13:29 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[HY000] [1040] Too many connections in /home/inboxmailers/public_html/mark_lop_cross_pollination/lib/mySql.class.php:20
+Stack trace:
+#0 /home/inboxmailers/public_html/mark_lop_cross_pollination/lib/mySql.class.php(20): PDO->__construct('mysql:host=loca...', 'inboxmailers_in...', 'Fltuq(vbLY+n', Array)
+#1 /home/inboxmailers/public_html/mark_lop_cross_pollination/lib/siCommon.class.php(13): mySql->__construct('localhost', 'inboxmailers_in...', 'Fltuq(vbLY+n', 'inboxmailers_in...')
+#2 /home/inboxmailers/public_html/mark_lop_cross_pollination/lib/lists.class.php(13): siCommon->__construct('localhost', 'inboxmailers_in...', 'Fltuq(vbLY+n', 'inboxmailers_in...')
+#3 /home/inboxmailers/public_html/mark_lop_cross_pollination/controllers/inboxmailers_integration/modules/home/controller.php(105): lists->__construct(Array)
+#4 /home/inboxmailers/public_html/mark_lop_cross_pollination/cli/inboxmailers_integration/index.php(38) : eval()'d code(1): homeController->callProcessSignal()
+#5 /home/i in /home/inboxmailers/public_html/mark_lop_cross_pollination/lib/mySql.class.php on line 20
+[18-Dec-2023 02:13:29 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[HY000] [1040] Too many connections in /home/inboxmailers/public_html/mark_lop_cross_pollination/lib/mySql.class.php:20
+Stack trace:
+#0 /home/inboxmailers/public_html/mark_lop_cross_pollination/lib/mySql.class.php(20): PDO->__construct('mysql:host=loca...', 'inboxmailers_in...', 'Fltuq(vbLY+n', Array)
+#1 /home/inboxmailers/public_html/mark_lop_cross_pollination/lib/siCommon.class.php(13): mySql->__construct('', '', '', '')
+#2 /home/inboxmailers/public_html/mark_lop_cross_pollination/controllers/inboxmailers_integration/modules/home/controller.php(138): siCommon->__construct()
+#3 /home/inboxmailers/public_html/mark_lop_cross_pollination/cli/inboxmailers_integration/index.php(38) : eval()'d code(1): homeController->callProcessSignal()
+#4 /home/inboxmailers/public_html/mark_lop_cross_pollination/cli/inboxmailers_integration/index.php(38): eval()
+#5 {main}
+  thrown in /home/inboxmailers/public_html/mark_lop_cross_pollination/lib/mySql.class.php on line 20
+[19-Dec-2023 00:09:09 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[HY000] [1040] Too many connections in /home/inboxmailers/public_html/mark_lop_cross_pollination/lib/mySql.class.php:20
+Stack trace:
+#0 /home/inboxmailers/public_html/mark_lop_cross_pollination/lib/mySql.class.php(20): PDO->__construct('mysql:host=loca...', 'inboxmailers_in...', 'Fltuq(vbLY+n', Array)
+#1 /home/inboxmailers/public_html/mark_lop_cross_pollination/lib/siCommon.class.php(13): mySql->__construct('', '', '', '')
+#2 /home/inboxmailers/public_html/mark_lop_cross_pollination/controllers/inboxmailers_integration/modules/home/controller.php(138): siCommon->__construct()
+#3 /home/inboxmailers/public_html/mark_lop_cross_pollination/cli/inboxmailers_integration/index.php(38) : eval()'d code(1): homeController->callProcessSignal()
+#4 /home/inboxmailers/public_html/mark_lop_cross_pollination/cli/inboxmailers_integration/index.php(38): eval()
+#5 {main}
+  thrown in /home/inboxmailers/public_html/mark_lop_cross_pollination/lib/mySql.class.php on line 20
+[19-Dec-2023 00:09:10 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[HY000] [1040] Too many connections in /home/inboxmailers/public_html/mark_lop_cross_pollination/lib/mySql.class.php:20
+Stack trace:
+#0 /home/inboxmailers/public_html/mark_lop_cross_pollination/lib/mySql.class.php(20): PDO->__construct('mysql:host=loca...', 'inboxmailers_in...', 'Fltuq(vbLY+n', Array)
+#1 /home/inboxmailers/public_html/mark_lop_cross_pollination/lib/siCommon.class.php(13): mySql->__construct('localhost', 'inboxmailers_in...', 'Fltuq(vbLY+n', 'inboxmailers_in...')
+#2 /home/inboxmailers/public_html/mark_lop_cross_pollination/lib/lists.class.php(13): siCommon->__construct('localhost', 'inboxmailers_in...', 'Fltuq(vbLY+n', 'inboxmailers_in...')
+#3 /home/inboxmailers/public_html/mark_lop_cross_pollination/controllers/inboxmailers_integration/modules/home/controller.php(105): lists->__construct(Array)
+#4 /home/inboxmailers/public_html/mark_lop_cross_pollination/cli/inboxmailers_integration/index.php(38) : eval()'d code(1): homeController->callProcessSignal()
+#5 /home/i in /home/inboxmailers/public_html/mark_lop_cross_pollination/lib/mySql.class.php on line 20
+[19-Dec-2023 00:09:11 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[HY000] [1040] Too many connections in /home/inboxmailers/public_html/mark_lop_cross_pollination/lib/mySql.class.php:20
+Stack trace:
+#0 /home/inboxmailers/public_html/mark_lop_cross_pollination/lib/mySql.class.php(20): PDO->__construct('mysql:host=loca...', 'inboxmailers_in...', 'Fltuq(vbLY+n', Array)
+#1 /home/inboxmailers/public_html/mark_lop_cross_pollination/lib/siCommon.class.php(13): mySql->__construct('', '', '', '')
+#2 /home/inboxmailers/public_html/mark_lop_cross_pollination/controllers/inboxmailers_integration/modules/home/controller.php(138): siCommon->__construct()
+#3 /home/inboxmailers/public_html/mark_lop_cross_pollination/cli/inboxmailers_integration/index.php(38) : eval()'d code(1): homeController->callProcessSignal()
+#4 /home/inboxmailers/public_html/mark_lop_cross_pollination/cli/inboxmailers_integration/index.php(38): eval()
+#5 {main}
+  thrown in /home/inboxmailers/public_html/mark_lop_cross_pollination/lib/mySql.class.php on line 20
+[19-Dec-2023 00:09:14 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[HY000] [1040] Too many connections in /home/inboxmailers/public_html/mark_lop_cross_pollination/lib/mySql.class.php:20
+Stack trace:
+#0 /home/inboxmailers/public_html/mark_lop_cross_pollination/lib/mySql.class.php(20): PDO->__construct('mysql:host=loca...', 'inboxmailers_in...', 'Fltuq(vbLY+n', Array)
+#1 /home/inboxmailers/public_html/mark_lop_cross_pollination/lib/siCommon.class.php(13): mySql->__construct('', '', '', '')
+#2 /home/inboxmailers/public_html/mark_lop_cross_pollination/controllers/inboxmailers_integration/modules/home/controller.php(138): siCommon->__construct()
+#3 /home/inboxmailers/public_html/mark_lop_cross_pollination/cli/inboxmailers_integration/index.php(38) : eval()'d code(1): homeController->callProcessSignal()
+#4 /home/inboxmailers/public_html/mark_lop_cross_pollination/cli/inboxmailers_integration/index.php(38): eval()
+#5 {main}
+  thrown in /home/inboxmailers/public_html/mark_lop_cross_pollination/lib/mySql.class.php on line 20
+[19-Dec-2023 00:09:16 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[HY000] [1040] Too many connections in /home/inboxmailers/public_html/mark_lop_cross_pollination/lib/mySql.class.php:20
+Stack trace:
+#0 /home/inboxmailers/public_html/mark_lop_cross_pollination/lib/mySql.class.php(20): PDO->__construct('mysql:host=loca...', 'inboxmailers_in...', 'Fltuq(vbLY+n', Array)
+#1 /home/inboxmailers/public_html/mark_lop_cross_pollination/lib/siCommon.class.php(13): mySql->__construct('', '', '', '')
+#2 /home/inboxmailers/public_html/mark_lop_cross_pollination/controllers/inboxmailers_integration/modules/home/controller.php(138): siCommon->__construct()
+#3 /home/inboxmailers/public_html/mark_lop_cross_pollination/cli/inboxmailers_integration/index.php(38) : eval()'d code(1): homeController->callProcessSignal()
+#4 /home/inboxmailers/public_html/mark_lop_cross_pollination/cli/inboxmailers_integration/index.php(38): eval()
+#5 {main}
+  thrown in /home/inboxmailers/public_html/mark_lop_cross_pollination/lib/mySql.class.php on line 20
+[19-Dec-2023 00:09:20 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[HY000] [1040] Too many connections in /home/inboxmailers/public_html/mark_lop_cross_pollination/lib/mySql.class.php:20
+Stack trace:
+#0 /home/inboxmailers/public_html/mark_lop_cross_pollination/lib/mySql.class.php(20): PDO->__construct('mysql:host=loca...', 'inboxmailers_in...', 'Fltuq(vbLY+n', Array)
+#1 /home/inboxmailers/public_html/mark_lop_cross_pollination/lib/siCommon.class.php(13): mySql->__construct('', '', '', '')
+#2 /home/inboxmailers/public_html/mark_lop_cross_pollination/controllers/inboxmailers_integration/modules/home/controller.php(138): siCommon->__construct()
+#3 /home/inboxmailers/public_html/mark_lop_cross_pollination/cli/inboxmailers_integration/index.php(38) : eval()'d code(1): homeController->callProcessSignal()
+#4 /home/inboxmailers/public_html/mark_lop_cross_pollination/cli/inboxmailers_integration/index.php(38): eval()
+#5 {main}
+  thrown in /home/inboxmailers/public_html/mark_lop_cross_pollination/lib/mySql.class.php on line 20
+[19-Dec-2023 00:09:25 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[HY000] [1040] Too many connections in /home/inboxmailers/public_html/mark_lop_cross_pollination/lib/mySql.class.php:20
+Stack trace:
+#0 /home/inboxmailers/public_html/mark_lop_cross_pollination/lib/mySql.class.php(20): PDO->__construct('mysql:host=loca...', 'inboxmailers_in...', 'Fltuq(vbLY+n', Array)
+#1 /home/inboxmailers/public_html/mark_lop_cross_pollination/lib/siCommon.class.php(13): mySql->__construct('localhost', 'inboxmailers_in...', 'Fltuq(vbLY+n', 'inboxmailers_in...')
+#2 /home/inboxmailers/public_html/mark_lop_cross_pollination/lib/lists.class.php(13): siCommon->__construct('localhost', 'inboxmailers_in...', 'Fltuq(vbLY+n', 'inboxmailers_in...')
+#3 /home/inboxmailers/public_html/mark_lop_cross_pollination/controllers/inboxmailers_integration/modules/home/controller.php(105): lists->__construct(Array)
+#4 /home/inboxmailers/public_html/mark_lop_cross_pollination/cli/inboxmailers_integration/index.php(38) : eval()'d code(1): homeController->callProcessSignal()
+#5 /home/i in /home/inboxmailers/public_html/mark_lop_cross_pollination/lib/mySql.class.php on line 20
+[19-Dec-2023 00:09:27 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[HY000] [1040] Too many connections in /home/inboxmailers/public_html/mark_lop_cross_pollination/lib/mySql.class.php:20
+Stack trace:
+#0 /home/inboxmailers/public_html/mark_lop_cross_pollination/lib/mySql.class.php(20): PDO->__construct('mysql:host=loca...', 'inboxmailers_in...', 'Fltuq(vbLY+n', Array)
+#1 /home/inboxmailers/public_html/mark_lop_cross_pollination/lib/siCommon.class.php(13): mySql->__construct('localhost', 'inboxmailers_in...', 'Fltuq(vbLY+n', 'inboxmailers_in...')
+#2 /home/inboxmailers/public_html/mark_lop_cross_pollination/lib/lists.class.php(13): siCommon->__construct('localhost', 'inboxmailers_in...', 'Fltuq(vbLY+n', 'inboxmailers_in...')
+#3 /home/inboxmailers/public_html/mark_lop_cross_pollination/controllers/inboxmailers_integration/modules/home/controller.php(105): lists->__construct(Array)
+#4 /home/inboxmailers/public_html/mark_lop_cross_pollination/cli/inboxmailers_integration/index.php(38) : eval()'d code(1): homeController->callProcessSignal()
+#5 /home/i in /home/inboxmailers/public_html/mark_lop_cross_pollination/lib/mySql.class.php on line 20
+[20-Dec-2023 02:25:17 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[HY000] [1040] Too many connections in /home/inboxmailers/public_html/mark_lop_cross_pollination/lib/campaigns.class.php:19
+Stack trace:
+#0 /home/inboxmailers/public_html/mark_lop_cross_pollination/lib/campaigns.class.php(19): PDO->__construct('mysql:host=loca...', 'inboxmailers_in...', 'Fltuq(vbLY+n', Array)
+#1 /home/inboxmailers/public_html/mark_lop_cross_pollination/controllers/inboxmailers_integration/modules/home/controller.php(83): campaigns->__construct()
+#2 /home/inboxmailers/public_html/mark_lop_cross_pollination/cli/inboxmailers_integration/index.php(38) : eval()'d code(1): homeController->callProcessSignal()
+#3 /home/inboxmailers/public_html/mark_lop_cross_pollination/cli/inboxmailers_integration/index.php(38): eval()
+#4 {main}
+  thrown in /home/inboxmailers/public_html/mark_lop_cross_pollination/lib/campaigns.class.php on line 19
+[20-Dec-2023 02:25:17 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[HY000] [1040] Too many connections in /home/inboxmailers/public_html/mark_lop_cross_pollination/lib/mySql.class.php:20
+Stack trace:
+#0 /home/inboxmailers/public_html/mark_lop_cross_pollination/lib/mySql.class.php(20): PDO->__construct('mysql:host=loca...', 'inboxmailers_in...', 'Fltuq(vbLY+n', Array)
+#1 /home/inboxmailers/public_html/mark_lop_cross_pollination/lib/siCommon.class.php(13): mySql->__construct('localhost', 'inboxmailers_in...', 'Fltuq(vbLY+n', 'inboxmailers_in...')
+#2 /home/inboxmailers/public_html/mark_lop_cross_pollination/lib/lists.class.php(13): siCommon->__construct('localhost', 'inboxmailers_in...', 'Fltuq(vbLY+n', 'inboxmailers_in...')
+#3 /home/inboxmailers/public_html/mark_lop_cross_pollination/controllers/inboxmailers_integration/modules/home/controller.php(105): lists->__construct(Array)
+#4 /home/inboxmailers/public_html/mark_lop_cross_pollination/cli/inboxmailers_integration/index.php(38) : eval()'d code(1): homeController->callProcessSignal()
+#5 /home/i in /home/inboxmailers/public_html/mark_lop_cross_pollination/lib/mySql.class.php on line 20
+[20-Dec-2023 02:25:18 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[HY000] [1040] Too many connections in /home/inboxmailers/public_html/mark_lop_cross_pollination/lib/mySql.class.php:20
+Stack trace:
+#0 /home/inboxmailers/public_html/mark_lop_cross_pollination/lib/mySql.class.php(20): PDO->__construct('mysql:host=loca...', 'inboxmailers_in...', 'Fltuq(vbLY+n', Array)
+#1 /home/inboxmailers/public_html/mark_lop_cross_pollination/lib/siCommon.class.php(13): mySql->__construct('localhost', 'inboxmailers_in...', 'Fltuq(vbLY+n', 'inboxmailers_in...')
+#2 /home/inboxmailers/public_html/mark_lop_cross_pollination/lib/lists.class.php(13): siCommon->__construct('localhost', 'inboxmailers_in...', 'Fltuq(vbLY+n', 'inboxmailers_in...')
+#3 /home/inboxmailers/public_html/mark_lop_cross_pollination/controllers/inboxmailers_integration/modules/home/controller.php(105): lists->__construct(Array)
+#4 /home/inboxmailers/public_html/mark_lop_cross_pollination/cli/inboxmailers_integration/index.php(38) : eval()'d code(1): homeController->callProcessSignal()
+#5 /home/i in /home/inboxmailers/public_html/mark_lop_cross_pollination/lib/mySql.class.php on line 20
+[20-Dec-2023 02:25:23 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[HY000] [1040] Too many connections in /home/inboxmailers/public_html/mark_lop_cross_pollination/lib/mySql.class.php:20
+Stack trace:
+#0 /home/inboxmailers/public_html/mark_lop_cross_pollination/lib/mySql.class.php(20): PDO->__construct('mysql:host=loca...', 'inboxmailers_in...', 'Fltuq(vbLY+n', Array)
+#1 /home/inboxmailers/public_html/mark_lop_cross_pollination/lib/siCommon.class.php(13): mySql->__construct('', '', '', '')
+#2 /home/inboxmailers/public_html/mark_lop_cross_pollination/controllers/inboxmailers_integration/modules/home/controller.php(138): siCommon->__construct()
+#3 /home/inboxmailers/public_html/mark_lop_cross_pollination/cli/inboxmailers_integration/index.php(38) : eval()'d code(1): homeController->callProcessSignal()
+#4 /home/inboxmailers/public_html/mark_lop_cross_pollination/cli/inboxmailers_integration/index.php(38): eval()
+#5 {main}
+  thrown in /home/inboxmailers/public_html/mark_lop_cross_pollination/lib/mySql.class.php on line 20
+[20-Dec-2023 02:25:24 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[HY000] [1040] Too many connections in /home/inboxmailers/public_html/mark_lop_cross_pollination/lib/mySql.class.php:20
+Stack trace:
+#0 /home/inboxmailers/public_html/mark_lop_cross_pollination/lib/mySql.class.php(20): PDO->__construct('mysql:host=loca...', 'inboxmailers_in...', 'Fltuq(vbLY+n', Array)
+#1 /home/inboxmailers/public_html/mark_lop_cross_pollination/lib/siCommon.class.php(13): mySql->__construct('localhost', 'inboxmailers_in...', 'Fltuq(vbLY+n', 'inboxmailers_in...')
+#2 /home/inboxmailers/public_html/mark_lop_cross_pollination/lib/lists.class.php(13): siCommon->__construct('localhost', 'inboxmailers_in...', 'Fltuq(vbLY+n', 'inboxmailers_in...')
+#3 /home/inboxmailers/public_html/mark_lop_cross_pollination/controllers/inboxmailers_integration/modules/home/controller.php(105): lists->__construct(Array)
+#4 /home/inboxmailers/public_html/mark_lop_cross_pollination/cli/inboxmailers_integration/index.php(38) : eval()'d code(1): homeController->callProcessSignal()
+#5 /home/i in /home/inboxmailers/public_html/mark_lop_cross_pollination/lib/mySql.class.php on line 20
+[20-Dec-2023 02:25:25 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[HY000] [1040] Too many connections in /home/inboxmailers/public_html/mark_lop_cross_pollination/lib/mySql.class.php:20
+Stack trace:
+#0 /home/inboxmailers/public_html/mark_lop_cross_pollination/lib/mySql.class.php(20): PDO->__construct('mysql:host=loca...', 'inboxmailers_in...', 'Fltuq(vbLY+n', Array)
+#1 /home/inboxmailers/public_html/mark_lop_cross_pollination/lib/siCommon.class.php(13): mySql->__construct('', '', '', '')
+#2 /home/inboxmailers/public_html/mark_lop_cross_pollination/controllers/inboxmailers_integration/modules/home/controller.php(138): siCommon->__construct()
+#3 /home/inboxmailers/public_html/mark_lop_cross_pollination/cli/inboxmailers_integration/index.php(38) : eval()'d code(1): homeController->callProcessSignal()
+#4 /home/inboxmailers/public_html/mark_lop_cross_pollination/cli/inboxmailers_integration/index.php(38): eval()
+#5 {main}
+  thrown in /home/inboxmailers/public_html/mark_lop_cross_pollination/lib/mySql.class.php on line 20
+[20-Dec-2023 02:25:26 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[HY000] [1040] Too many connections in /home/inboxmailers/public_html/mark_lop_cross_pollination/lib/campaigns.class.php:19
+Stack trace:
+#0 /home/inboxmailers/public_html/mark_lop_cross_pollination/lib/campaigns.class.php(19): PDO->__construct('mysql:host=loca...', 'inboxmailers_in...', 'Fltuq(vbLY+n', Array)
+#1 /home/inboxmailers/public_html/mark_lop_cross_pollination/controllers/inboxmailers_integration/modules/home/controller.php(83): campaigns->__construct()
+#2 /home/inboxmailers/public_html/mark_lop_cross_pollination/cli/inboxmailers_integration/index.php(38) : eval()'d code(1): homeController->callProcessSignal()
+#3 /home/inboxmailers/public_html/mark_lop_cross_pollination/cli/inboxmailers_integration/index.php(38): eval()
+#4 {main}
+  thrown in /home/inboxmailers/public_html/mark_lop_cross_pollination/lib/campaigns.class.php on line 19
+[20-Dec-2023 02:25:34 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[HY000] [1040] Too many connections in /home/inboxmailers/public_html/mark_lop_cross_pollination/lib/mySql.class.php:20
+Stack trace:
+#0 /home/inboxmailers/public_html/mark_lop_cross_pollination/lib/mySql.class.php(20): PDO->__construct('mysql:host=loca...', 'inboxmailers_in...', 'Fltuq(vbLY+n', Array)
+#1 /home/inboxmailers/public_html/mark_lop_cross_pollination/lib/siCommon.class.php(13): mySql->__construct('', '', '', '')
+#2 /home/inboxmailers/public_html/mark_lop_cross_pollination/controllers/inboxmailers_integration/modules/home/controller.php(138): siCommon->__construct()
+#3 /home/inboxmailers/public_html/mark_lop_cross_pollination/cli/inboxmailers_integration/index.php(38) : eval()'d code(1): homeController->callProcessSignal()
+#4 /home/inboxmailers/public_html/mark_lop_cross_pollination/cli/inboxmailers_integration/index.php(38): eval()
+#5 {main}
+  thrown in /home/inboxmailers/public_html/mark_lop_cross_pollination/lib/mySql.class.php on line 20
+[20-Dec-2023 02:25:34 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[HY000] [1040] Too many connections in /home/inboxmailers/public_html/mark_lop_cross_pollination/lib/mySql.class.php:20
+Stack trace:
+#0 /home/inboxmailers/public_html/mark_lop_cross_pollination/lib/mySql.class.php(20): PDO->__construct('mysql:host=loca...', 'inboxmailers_in...', 'Fltuq(vbLY+n', Array)
+#1 /home/inboxmailers/public_html/mark_lop_cross_pollination/lib/siCommon.class.php(13): mySql->__construct('', '', '', '')
+#2 /home/inboxmailers/public_html/mark_lop_cross_pollination/controllers/inboxmailers_integration/modules/home/controller.php(138): siCommon->__construct()
+#3 /home/inboxmailers/public_html/mark_lop_cross_pollination/cli/inboxmailers_integration/index.php(38) : eval()'d code(1): homeController->callProcessSignal()
+#4 /home/inboxmailers/public_html/mark_lop_cross_pollination/cli/inboxmailers_integration/index.php(38): eval()
+#5 {main}
+  thrown in /home/inboxmailers/public_html/mark_lop_cross_pollination/lib/mySql.class.php on line 20
